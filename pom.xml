@@ -176,7 +176,7 @@
             <dependency>
                 <groupId>dev.openjavaformat</groupId>
                 <artifactId>open-java-format</artifactId>
-                <version>21.1.2</version>
+                <version>21.1.4</version>
             </dependency>
         </dependencies>
       </plugin>
@@ -202,7 +202,7 @@
       </plugin>
       <plugin>
         <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
         <configuration>
           <reportsDirectory>
             ${project.build.directory}/reports/surefire
