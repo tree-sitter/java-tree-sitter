@@ -176,7 +176,7 @@
             <dependency>
                 <groupId>dev.openjavaformat</groupId>
                 <artifactId>open-java-format</artifactId>
-                <version>21.1.4</version>
+                <version>21.2.0</version>
             </dependency>
         </dependencies>
       </plugin>
@@ -248,7 +248,7 @@
       </plugin>
       <plugin>
         <artifactId>maven-source-plugin</artifactId>
-        <version>3.4.0</version>
+        <version>3.5.0</version>
         <executions>
           <execution>
             <goals>
